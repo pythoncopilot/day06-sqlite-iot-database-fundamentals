@@ -34,3 +34,30 @@ Stores user and system activity history.
 
 ## Notes
 Future projects will connect Arduino sensor data directly into this database and later expose the information through APIs and web dashboards.
+
+## Phase 2 - Sample Data Insertion
+
+In this phase, sample IoT data was inserted into the SQLite database to simulate a real-world system with users, devices, sensor readings, and activity logs.
+
+### Data Inserted
+
+#### Users Table
+- admin user (active system user)
+- john user (normal user)
+
+#### Devices Table
+- Living Room Light (ON, power level 75)
+- Bedroom Fan (OFF, power level 40)
+
+#### Sensor Readings Table
+- Temperature, humidity, and light level readings linked to devices
+
+#### Activity Logs Table
+- System initialization event
+- User login event simulation
+
+### Purpose of This Phase
+
+This phase demonstrates how structured relational data is inserted into multiple tables in a database. It helps simulate how IoT systems continuously generate and store data from sensors and how users interact with devices over time.
+
+This step prepares the foundation for SQL querying, data filtering, and later integration with REST APIs and web dashboards.

@@ -61,3 +61,49 @@ In this phase, sample IoT data was inserted into the SQLite database to simulate
 This phase demonstrates how structured relational data is inserted into multiple tables in a database. It helps simulate how IoT systems continuously generate and store data from sensors and how users interact with devices over time.
 
 This step prepares the foundation for SQL querying, data filtering, and later integration with REST APIs and web dashboards.
+
+
+## Phase 3 - Data Querying and Visualization
+
+This phase focuses on reading and displaying stored IoT data from the SQLite database using Python queries. Instead of only inserting data, this step demonstrates how information is retrieved and analyzed from multiple tables.
+
+#### Users Table
+- Retrieved all user records using SELECT queries
+
+#### Devices Table
+- Retrieved all devices with their status, location, and power levels
+
+#### Sensor Readings Table
+- Retrieved sensor data ordered by timestamp to simulate real-time monitoring (latest first)
+
+#### Activity Logs Table
+- Retrieved system activity history including initialization and user actions
+
+### Purpose of This Phase
+
+This phase introduces SQL data retrieval operations such as SELECT queries and ORDER BY sorting. It demonstrates how IoT systems extract meaningful information from stored data for monitoring and analysis.
+
+---
+
+## Phase 4 - Data Filtering and Conditional Queries
+
+This phase introduces SQL filtering techniques to extract specific subsets of data instead of displaying entire tables. This simulates real-world IoT decision-making where only relevant conditions are monitored.
+
+#### Active Users Filter
+- Retrieved only users where `is_active = 1`
+
+#### Device Status Filter
+- Retrieved only devices with `status = 'ON'`
+
+#### Power Level Filter
+- Retrieved devices with power level above a defined threshold
+
+#### Latest Sensor Reading
+- Retrieved the most recent sensor entry using `ORDER BY` and `LIMIT`
+
+#### Temperature Threshold Filter
+- Retrieved sensor readings where temperature exceeded a defined value
+
+### Purpose of This Phase
+
+This phase demonstrates how SQL WHERE conditions, sorting, and limiting results are used in IoT systems to filter raw data into meaningful insights. These techniques are essential for building dashboards, alerts, and automation logic in real-world applications.
